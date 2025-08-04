@@ -1,0 +1,72 @@
+/* Plano de fundo geral */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #2b6777;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Cartões de destino */
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h2 {
+    margin: 15px;
+    font-size: 1.4em;
+}
+
+.card p {
+    margin: 0 15px 15px;
+}
+
+.card button {
+    margin: 0 15px 15px;
+    padding: 10px 15px;
+    background-color: #52ab98;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #407b6f;
+}
+
+/* Rodapé */
+footer {
+    background-color: #2b6777;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

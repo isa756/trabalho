@@ -1,0 +1,3 @@
+function saibaMais(destino) {
+    alert("Mais informações sobre: " + destino + " em breve!");
+}
